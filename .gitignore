@@ -1,0 +1,26 @@
+# Portable Python runtime and third-party binaries
+app/runtime/
+app/tools/*.exe
+
+# Downloaded media (keep the folders themselves)
+music/*
+!music/.gitkeep
+video/*
+!video/.gitkeep
+subs/*
+!subs/.gitkeep
+
+# Temporary download files and logs
+app/.tmp/
+app/logs/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Editor / OS noise
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

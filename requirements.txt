@@ -1,0 +1,4 @@
+# Runtime dependencies. Missing packages are installed automatically on start.
+yt-dlp[default]
+mutagen
+Pillow
